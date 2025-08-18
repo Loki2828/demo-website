@@ -1,0 +1,388 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.bgimage {
+  width: 100%;
+  height: 100vh;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+  font-size: 18px;
+  background: transparent;
+  position: fixed;
+}
+.logo {
+  padding-left: 60px;
+  padding-top: 10px;
+  padding-bottom: 5px;
+}
+
+.navigation {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  z-index: 1;
+}
+
+.book {
+  background: #cdea4a;
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.navlast {
+  border: 2px solid black;
+  border-radius: 4px;
+  color: #005417;
+  background-color: #dbf056;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+.navbar {
+  display: flex;
+  gap: 60px;
+  padding: 8px 15px;
+}
+
+.forms {
+  width: 450px;
+  height: 610px;
+  border: 1px solid black;
+  background-color: #ffffff;
+  border-radius: 15px;
+  margin-left: 690px;
+  padding: 0px 30px;
+}
+
+.get {
+  padding-top: 20px;
+  text-align: center;
+  font-size: 32px;
+  font-family: "Mulish", sans-serif;
+  font-weight: 0900;
+  letter-spacing: 4px;
+}
+.one {
+  padding-top: 5px;
+}
+.three {
+  padding: 8px;
+  border: 1px solid #9c9c9c;
+  border-radius: 3px;
+  font-size: 14px;
+  margin: 15px;
+  position: relative;
+}
+
+
+
+
+.four {
+  display: flex;
+  gap: 26px;
+  margin-left: 15px;
+  font-size: 13px;
+  line-height: 20px;
+  padding-top: 7px;
+  font-family: "Poppins", sans-serif;
+}
+
+.seven {
+  padding: 18px;
+  width: 150px;
+ font-size: 16px;
+}
+.specify {
+  padding: 8px;
+  font-size: 13.5px;
+  border: 1px solid #9c9c9c;
+  border-radius: 3px;
+  color: #9c9c9c;
+}
+.last {
+  margin-top: 5px;
+  font-size: 18px;
+  text-align: center;
+  color: #9c9c9c;
+}
+.nav-container {
+  position: relative;
+}
+
+.quote-button {
+  background-color: #005417;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-left: 150px;
+  margin-top: 20px;
+}
+.page2 {
+  top: 100px;
+  position: absolute;
+  left: 250px;
+}
+
+.section {
+  position: relative;
+}
+.logoone {
+  position: absolute;
+  top: 300px;
+  left: 100px;
+}
+.options{
+  margin-top: 5px;
+  color: #9c9c9c;
+
+}
+
+.choose{
+  padding-left: -1px;
+}
+
+.imgone {
+  margin-top: 3px;
+}
+.family {
+  width: 100%;
+  height: 150px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: bold;
+  font-size: 32px;
+  line-height: 32px;
+  letter-spacing: 30%;
+}
+.section2 {
+  height: 50px;
+  background-image: url(images/Group\ 44.png);
+  text-align: center;
+  font-size: 36px;
+  font-family: sans-serif;
+  font-weight: 800;
+  color: white;
+  width: 100%;
+  padding: 8px 0;
+  margin-top: 5px;
+}
+
+.newpage {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  margin: auto;
+  margin-top: 100px;
+}
+
+.on {
+  width: 520px;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 25px;
+  font-family: "Poppins", sans-serif;
+
+  font-style: italic;
+}
+.onoff {
+  margin-bottom: 40px;
+}
+
+.third {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  text-align: center;
+  font-style: bold;
+  color: #0f5b92;
+  margin-top: 80px;
+  font-size: 28px;
+  letter-spacing: 5px;
+}
+
+.mmm {
+  width: 100%;
+  margin-top: 20px;
+  position: absolute;
+}
+
+.imagess {
+  padding-left: 80px;
+}
+.twenty {
+  display: flex;
+  width: 100%;
+
+  position: relative;
+  top: 200px;
+  left: -20px;
+  gap: 1100px;
+}
+
+.paragraph {
+  position: absolute;
+  text-align: center;
+  width: 600px;
+  height: 70px;
+  font-size: 13px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  color: #ffffff;
+  border: 1.5px solid #cfcfcf;
+  border-radius: 8px;
+  padding-top: 8px;
+  backdrop-filter: blur(49.36px);
+  margin-left: 450px;
+  margin-top: -50px;
+}
+.para {
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.trio {
+  font-size: 28px;
+  font-family: "Poppins", sans-serif;
+  color: #0f5b92;
+  position: absolute;
+  margin-top: 430px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-left: 600px;
+}
+
+.trioo {
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  color: #9c9c9c;
+  position: absolute;
+  margin-top: 475px;
+  font-weight: 600;
+  font-style: bold;
+  margin-left: 470px;
+}
+
+.triooo {
+  position: absolute;
+  margin-top: 530px;
+  width: 500px;
+  display: flex;
+  font-size: 14px;
+  font-family: "Poppins", sans-serif;
+  color: #9c9c9c;
+  gap: 20px;
+  margin-left: 510px;
+  font-weight: 500;
+}
+
+.ggg {
+  width: px;
+  height: 150px;
+  color: black;
+  border: 1px solid #9c9c9c;
+}
+.kkk {
+  margin-left: 50px;
+}
+
+.lll {
+  margin-right: 40px;
+}
+.trioos {
+  font-size: 40px;
+  font-family: "Poppins", sans-serif;
+  color: #0f5b92;
+  position: absolute;
+  margin-top: 730px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  margin-left: 350px;
+  font-style: bold;
+}
+.twoos{
+  margin-top: 800px;
+  margin-bottom: 100px;
+}
+
+.threeee{
+  display: flex;
+  gap: 10px;
+  margin-left: 400px;
+ 
+}
+
+.twoooo{
+ display: flex;
+  gap: 18px;
+  margin-left: 400px;
+}
+
+.drop{
+  padding: 6px;
+  padding-left: 2px;
+  font-size: 14px;
+  color: #9c9c9c;
+  font-family:"Poppins", sans-serif;
+ margin-left: 14px;
+ border-color: #9c9c9c;
+ border-radius: 3px;
+ 
+ 
+}
+.dropone{
+  
+  font-size: 14px;
+  color: #9c9c9c;
+  font-family:"Poppins", sans-serif;
+ margin-left: 16px;
+ letter-spacing: 1px;
+ padding: 6px;
+ border-color: #9c9c9c;
+ border-radius: 3px;
+ padding-right: 20px;
+}
+
+.droponee{
+  
+  font-size: 14px;
+  color: #9c9c9c;
+  font-family:"Poppins", sans-serif;
+ margin-left: 30px;
+ letter-spacing: 1px;
+ padding: 6px;
+ padding-right: 22px;
+ margin-top: 10px;
+ border-radius: 3px;
+ border-color: #9c9c9c;
+}
+
+.oness{
+  margin-top: 10px;
+}
+.dropnee{
+  
+  font-size: 14px;
+  color: #9c9c9c;
+  font-family:"Poppins", sans-serif;
+ margin-left: 12px;
+ 
+ padding: 6px;
+ padding-right: 22px;
+ margin-top: 10px;
+ border-radius: 3px;
+ border-color: #9c9c9c;
+}
